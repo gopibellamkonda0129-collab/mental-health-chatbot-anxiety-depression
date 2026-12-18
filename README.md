@@ -1,22 +1,45 @@
-# Mental Health Chatbot Anxiety Depression
+# Mental Health Chatbot Intent Baseline (Academic Demo)
 
-This project is prepared for GitHub portfolio/research review.
+Safety-disclaimed NLP intent-classification baseline for a mental-health chatbot dataset (TF-IDF + Logistic Regression).
 
-## Main entry points
-- Portfolio README: [`portfolio/README.md`](portfolio/README.md)
-- Source notebook: [`portfolio/notebooks/`](portfolio/notebooks/)
-- Executed notebook: see `*.executed.ipynb` in [`portfolio/notebooks/`](portfolio/notebooks/)
-- Metrics: [`portfolio/reports/`](portfolio/reports/)
-- Figures: [`portfolio/reports/figures/`](portfolio/reports/figures/)
-- Research docs: [`portfolio/docs/`](portfolio/docs/)
+## Problem
+Build a safe, reproducible intent-classification baseline for a mental-health support chatbot dataset (anxiety/depression-oriented intents).
 
-## Quick start
+## Approach
+Loaded intents JSON, performed basic EDA, trained a TF-IDF + Logistic Regression intent classifier with a most-frequent baseline, and evaluated accuracy/F1; includes an explicit safety disclaimer (not clinical/crisis support).
+
+## Results (from executed run)
+| Model | Accuracy | Macro_F1 | Weighted_F1 |
+| --- | --- | --- | --- |
+| Baseline (most frequent) | 0.0213 | 0.0012 | 0.0009 |
+| TFIDF + Logistic Regression | 0.1277 | 0.0719 | 0.1038 |
+
+> Metrics are from the executed notebook run saved in `portfolio/reports/model_metrics.csv`. See the executed notebook for full outputs.
+
+## Repository structure
+- `portfolio/` — reproducible project package
+  - `notebooks/chatbot_intent_baseline.ipynb` — source notebook
+  - `notebooks/chatbot_intent_baseline.executed.ipynb` — executed notebook with outputs
+  - `reports/` — metrics, summaries, and figures
+  - `docs/` — methodology, results, limitations, references, data dictionary
+  - `README.md` — detailed portfolio documentation
+  - `CONTRIBUTION_STATEMENT.md` — authorship statement
+- `README.md` — this file
+- `LICENSE` — MIT license
+
+## How to run
 ```bash
 pip install -r portfolio/requirements.txt
+cd portfolio/notebooks
+jupyter nbconvert --to notebook --execute chatbot_intent_baseline.ipynb --output chatbot_intent_baseline.executed.ipynb
 ```
 
-Then open/run the notebook in `portfolio/notebooks/`.
+## Data
+Local `mental/mentalhealth (1).json` intents dataset included in project materials. No synthetic data added.
 
-## Notes
-- Raw/original materials are preserved in this folder.
-- Do not commit large/private datasets; see `.gitignore`.
+## Notes / limitations
+- This is an academic/portfolio project; see `portfolio/docs/limitations.md` for full limitations.
+- Original local working materials were kept locally but are excluded from GitHub to keep the repo clean.
+
+## Author
+**Gopi Bellamkonda**

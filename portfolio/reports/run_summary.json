@@ -1,0 +1,30 @@
+{
+  "n_patterns": 231,
+  "n_intents": 79,
+  "results": [
+    {
+      "Model": "Baseline (most frequent)",
+      "Accuracy": 0.02127659574468085,
+      "Macro_F1": 0.0011574074074074073,
+      "Weighted_F1": 0.0008865248226950354
+    },
+    {
+      "Model": "TFIDF + Logistic Regression",
+      "Accuracy": 0.1276595744680851,
+      "Macro_F1": 0.07192307692307692,
+      "Weighted_F1": 0.10376432078559739
+    }
+  ],
+  "top_tags": {
+    "greeting": 12,
+    "casual": 11,
+    "goodbye": 8,
+    "about": 8,
+    "sad": 8,
+    "default": 8,
+    "help": 7,
+    "happy": 7,
+    "sleep": 6,
+    "death": 6
+  }
+}
